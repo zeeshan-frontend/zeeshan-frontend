@@ -1,16 +1,55 @@
-## Hi there 👋
+README.md
+-# Hi 👋 I'm Zeeshan Bahadur
 
-<!--
-**zeeshan-frontend/zeeshan-frontend** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Frontend Web Development learner** from Pakistan, currently building
+strong foundations in **Semantic HTML**, **Forms & Validation**, and **SEO Basics**.
 
-Here are some ideas to get you started:
+I believe in learning by building small, meaningful projects and improving
+my skills step by step.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 What I'm Currently Learning
+
+- Semantic HTML (best practices)
+- HTML Forms & Client-side Validation
+- SEO Basics (on-page & structure)
+- Git & GitHub
+
+---
+
+## 🛠️ Skills (Growing)
+
+- HTML5
+- Semantic Web Structure
+- Form Validation
+- Basic SEO
+- Git & GitHub
+
+---
+
+## 📂 Projects
+
+- 🌐 Personal Homepage (Semantic HTML + SEO)
+- 🧩 HTML Forms Practice
+- 📘 Learning-based mini projects
+
+(Projects will be improved regularly as I learn more.)
+
+---
+
+## 🎯 My Goal
+
+To become a **skilled frontend web developer** by consistently learning,
+building projects, and following best practices.
+
+---
+
+## 📬 Connect With Me
+
+- GitHub: https://github.com/your-username
+
+---
+
+⭐ Thanks for visiting my profile!
+->
