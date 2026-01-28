@@ -47,7 +47,7 @@ building projects, and following best practices.
 
 ## 📬 Connect With Me
 
-- GitHub: https://github.com/your-username
+- GitHub: https://github.com/zeeshan-frontend
 
 ---
 
